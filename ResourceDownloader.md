@@ -5,11 +5,14 @@
     - [remain](#resourcedownloaderprototyperemain)
     - [ontick](#resourcedownloaderprototypeontick)
     - [onerror](#resourcedownloaderprototypeonerror)
-
+    - [remove](#resourcedownloaderprototyperemove)
+    - [clear](#resourcedownloaderprototypeclear)
 
 ## new ResourceDownloader
 
-new ResourceDownloader():ResourceDownloader は、インスタンスを生成します。
+new ResourceDownloader(parallel:UINT8 = 3):ResourceDownloader は、インスタンスを生成します。
+
+parallel を設定すると、並列ダウンロード数を調整できます。
 
 ```js
 var dl = new ResourceDownloader();
@@ -63,7 +66,11 @@ ResourceDownloader#ontick には、ダウンロードする都度呼び出され
 
 ResourceDownloader#onerror には、ダウンロードに失敗した場合に呼び出される関数を指定します。
 
+## ResourceDownloader.prototype.remove
 
+ResourceDownloader#remove(url:URLString):void は、urlに一致するダウンロード済みのリソースを削除します、
 
+## ResourceDownloader.prototype.clear
 
+ResourceDownloader#clear には、ダウンロード済みの全てのリソースを削除します。
 
