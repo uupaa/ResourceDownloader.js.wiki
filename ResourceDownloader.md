@@ -41,6 +41,16 @@ ResourceDownloader#source に URLString または URLStringArray を与えると
 - ダウンロードが進展すると、ontick に指定した関数がコールバックされます
 - ダウンロードが失敗すると、onerror に指定した関数がコールバックされます
 
+```js
+var url = "../lib/ResourceDownloader.js";
+var dl = new ResourceDownloader();
+
+dl.ontick = function() {
+    dl[url].byteLength;
+};
+dl.source = url;
+```
+
 ## ResourceDownloader.prototype.remain
 
 ResourceDownloader#remain からダウンロード待ちのリソース数が取得できます。
