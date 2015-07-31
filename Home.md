@@ -24,3 +24,7 @@ dl.source に URL や URL の配列を与えると自動的にダウンロード
                  "./package.json",
                  "./worker.js"];
 ```
+
+並列ダウンロードを行うとこのような Network グラフになります。
+
+![](http://gyazo.com/d67f80b27f1bbc423c3c8dad7e1e9615.png)
