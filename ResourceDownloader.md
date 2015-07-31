@@ -2,9 +2,9 @@
 
 - [new ResourceDownloader](#new-resourcedownloader)
     - [source](#resourcedownloaderprototypesource)
-    - [remain](#resourcedownloaderprototyperemain]
-    - [ontick](#resourcedownloaderprototypeontick]
-    - [onerror](#resourcedownloaderprototypeonerror]
+    - [remain](#resourcedownloaderprototyperemain)
+    - [ontick](#resourcedownloaderprototypeontick)
+    - [onerror](#resourcedownloaderprototypeonerror)
 
 
 ## new ResourceDownloader
