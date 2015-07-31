@@ -1,10 +1,10 @@
 ## API
 
-- [new ResourceDownloader](new-resourcedownloader)
-    - [source](resourcedownloaderprototypesource)
-    - [remain](resourcedownloaderprototyperemain]
-    - [ontick](resourcedownloaderprototypeontick]
-    - [onerror](resourcedownloaderprototypeonerror]
+- [new ResourceDownloader](#new-resourcedownloader)
+    - [source](#resourcedownloaderprototypesource)
+    - [remain](#resourcedownloaderprototyperemain]
+    - [ontick](#resourcedownloaderprototypeontick]
+    - [onerror](#resourcedownloaderprototypeonerror]
 
 
 ## new ResourceDownloader
@@ -52,6 +52,7 @@ ResourceDownloader#ontick には、ダウンロードする都度呼び出され
 ## ResourceDownloader.prototype.onerror
 
 ResourceDownloader#onerror には、ダウンロードに失敗した場合に呼び出される関数を指定します。
+
 
 
 
