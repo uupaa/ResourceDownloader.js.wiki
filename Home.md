@@ -1,7 +1,9 @@
 ResourceDownloader.js はリソースを並列にダウンロードする機能を提供します。
 
 dl.source に URL や URL の配列を与えると自動的にダウンロードを行います。  
-進捗があると、ontick に指定した関数をコールバックします。ダウンロードが完了すると、dl.remain がゼロになります。
+進捗があると、ontick に指定した関数をコールバックします。ダウンロードが完了すると、dl.remain がゼロになります。  
+
+ダウンロードしたリソースは ArrayBuffer の形で保持されています。ArrayBuffer へのアクセスは dl.source[url] で行います。
 
 
 ```js
@@ -10,6 +12,8 @@ dl.source に URL や URL の配列を与えると自動的にダウンロード
     dl.ontick = function() {
         if (dl.remain === 0) {
             console.log("finished");
+            // access to downloaded resource.
+            dl["../lib/ResourceDownloader.js"].byteLength; // -> 1234
         }
     };
     dl.onerror = function(error) {
