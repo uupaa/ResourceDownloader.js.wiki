@@ -1,4 +1,4 @@
-ResourceDownloader.js はリソースを並列にダウンロードする機能を提供します。
+ResourceDownloader.js はリソースをある程度並列にダウンロードする機能を提供します。
 
 dl.source に URL や URL の配列を与えると自動的にダウンロードを行います。  
 進捗があると、ontick に指定した関数をコールバックします。ダウンロードが完了すると、dl.remain がゼロになります。
