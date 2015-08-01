@@ -12,7 +12,7 @@
 
 new ResourceDownloader(parallel:UINT8 = 3):ResourceDownloader は、インスタンスを生成します。
 
-parallel を設定すると、並列ダウンロード数を調整できます。
+parallel は並列ダウンロード数の指定です。3 なら同時に最大3つまでのリソースをダウンロードします。
 
 ```js
 var dl = new ResourceDownloader();
@@ -73,4 +73,3 @@ ResourceDownloader#remove(url:URLString):void は、urlに一致するダウン�
 ## ResourceDownloader.prototype.clear
 
 ResourceDownloader#clear には、ダウンロード済みの全てのリソースを削除します。
-
