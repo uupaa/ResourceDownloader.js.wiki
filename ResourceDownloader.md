@@ -1,3 +1,7 @@
+ResourceDownloader オブジェクトは WebModule 名前空間に配置されています。
+利用時は WebModule.ResourceDownloader.xxx とするか、  
+`WebModule.publish = true;` を実行後に `ResourceDownloader.xxx` としてください。
+
 ## API
 
 - [new ResourceDownloader](#new-resourcedownloader)
